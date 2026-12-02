@@ -1,0 +1,185 @@
+@import url("https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Inter:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap");
+
+/* General Styles */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: "Public Sans", sans-serif;
+  background-color: #f2f2f2;
+  color: #171717;
+}
+
+/* Navigation Bar Styles */
+.NavBar-Rectangle {
+  width: 100%;
+  height: 70px;
+  background-color: #111;
+  border-bottom: 4px solid #f26a3d;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.NavBar-Brand {
+  position: absolute;
+  top: 0;
+  left: 24px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  color: white;
+  font-size: 36px;
+  letter-spacing: 3px;
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 700;
+}
+
+.NavBar-Links {
+  position: absolute;
+  top: 0;
+  right: 24px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.NavBar-Links a {
+  position: relative;
+  top: -2px;
+  color: white;
+  font-size: 25px;
+  text-decoration: none;
+  font-family: "BBH Bogle", sans-serif;
+}
+
+.NavBar-Links a:hover,
+.NavBar-Links a:focus-visible {
+  color: #bdbdbd;
+}
+
+main.Page-Content {
+  box-sizing: border-box;
+  width: calc(100% - 80px);
+  max-width: 1000px;
+  margin: 64px auto 40px;
+  padding: 36px 0;
+}
+
+main.Page-Content [id^="Page-Header-"] {
+  letter-spacing: 10px;
+}
+
+main.Page-Content [id^="Page-Header-"] h1 {
+  margin: 0;
+  color: #171717;
+  font-family: "Inter", sans-serif;
+  font-size: 72px;
+  font-weight: 700;
+}
+
+main.Page-Content [id^="Page-Header-"] h1::after {
+  content: "";
+  display: block;
+  width: 112px;
+  height: 5px;
+  margin-top: 14px;
+  background-color: #f26a3d;
+}
+
+main.Page-Content [id^="Page-Description-"] {
+  margin-top: 24px;
+}
+
+main.Page-Content [id^="Page-Description-"] p {
+  margin: 0;
+  color: #333;
+  font-size: 16px;
+  letter-spacing: 1px;
+  line-height: 1.6;
+  font-family: "Public Sans", sans-serif;
+}
+
+.Crew-Sections {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.Crew-Section {
+  padding: 24px;
+  background-color: #e5e5e5;
+  border-top: 3px solid #f26a3d;
+}
+
+.Crew-Section h2 {
+  margin: 0 0 12px;
+  color: #222;
+  font-family: "Inter", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.Crew-Section p {
+  margin: 0;
+  color: #333;
+  font-family: "Public Sans", sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+  main.Page-Content {
+    width: calc(100% - 56px);
+    padding: 30px 0;
+  }
+
+  main.Page-Content [id^="Page-Header-"] h1 {
+    font-size: 56px;
+  }
+
+  .Crew-Sections {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 560px) {
+  .NavBar-Brand {
+    display: none;
+  }
+
+  .NavBar-Links {
+    right: 12px;
+    gap: 10px;
+  }
+
+  .NavBar-Links a {
+    font-size: 15px;
+  }
+
+  main.Page-Content {
+    width: calc(100% - 40px);
+    margin-top: 40px;
+    padding: 24px 0;
+  }
+
+  main.Page-Content [id^="Page-Header-"] h1 {
+    font-size: 42px;
+  }
+
+  .Crew-Sections {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-top: 28px;
+  }
+
+  .Crew-Section {
+    padding: 20px;
+  }
+
+}
